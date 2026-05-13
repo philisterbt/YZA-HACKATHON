@@ -1,0 +1,30 @@
+# Node / Frontend
+node_modules/
+dist/
+build/
+.npm/
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.pytest_cache/
+
+# Environment Variables
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite3
+
+# Temporary / Generated Files
+*.pdf
+pdf_text.txt
+test_*.py
+
+# OS Files
+.DS_Store
+Thumbs.db
